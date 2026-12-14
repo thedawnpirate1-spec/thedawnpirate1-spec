@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="84" viewBox="0 0 92 84">
+<title>JSDoc</title>
+<rect x="1" y="1" width="90" height="82" rx="12" fill="#19263c"/>
+<rect x="22" y="4" width="48" height="48" rx="12" fill="#956110"/>
+<svg xmlns="http://www.w3.org/2000/svg" x="30" y="12" width="32" height="32" viewBox="0 0 75 75"><path d="M13 4h33l16 16v50H13zM45 5v17h16" fill="none" stroke="white" stroke-width="5" stroke-linejoin="round"/><text x="37" y="55" font-family="Arial,sans-serif" font-weight="bold" font-size="29" text-anchor="middle" fill="white">JS</text></svg>
+<text x="46" y="67" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#f2f6ff">JSDoc</text>
+</svg>

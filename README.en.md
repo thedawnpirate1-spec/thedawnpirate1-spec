@@ -62,7 +62,7 @@ We built the Angular board as a team. For my portfolio version, I replaced Supab
 | **Frontend** | <img src="assets/stack/angular.svg" alt="Angular" width="92"> <img src="assets/stack/react.svg" alt="React" width="92"> <img src="assets/stack/nextjs.svg" alt="Next.js" width="92"> <img src="assets/stack/typescript.svg" alt="TypeScript" width="92"> <img src="assets/stack/tailwindcss.svg" alt="Tailwind CSS" width="92"> |
 | **Backend** | <img src="assets/stack/python.svg" alt="Python" width="92"> <img src="assets/stack/django.svg" alt="Django" width="92"> <img src="assets/stack/api.svg" alt="REST APIs" width="92"> |
 | **Databases** | <img src="assets/stack/postgresql.svg" alt="PostgreSQL" width="92"> <img src="assets/stack/sql.svg" alt="SQLite" width="92"> <img src="assets/stack/superbase.svg" alt="Supabase" width="92"> |
-| **Tools** | <img src="assets/stack/git.svg" alt="Git" width="92"> <img src="assets/stack/docker.svg" alt="Docker" width="92"> <img src="assets/stack/vscode.svg" alt="VS Code" width="92"> |
+| **Tools** | <img src="assets/stack/git.svg" alt="Git" width="92"> <img src="assets/stack/docker.svg" alt="Docker" width="92"> <img src="assets/stack/vscode.svg" alt="VS Code" width="92"> <img src="assets/stack/jsdoc.svg" alt="JSDoc" width="92"> |
 | **AI tools** | <img src="assets/stack/claude.svg" alt="Claude" width="92"> <img src="assets/stack/codex.svg" alt="Codex" width="92"> <img src="assets/stack/antigravity.svg" alt="Google Antigravity" width="92"> <img src="assets/stack/gemini.svg" alt="Gemini" width="92"> |
 | **Teamwork** | <img src="assets/stack/scrum.svg" alt="Scrum" width="92"> |
 
