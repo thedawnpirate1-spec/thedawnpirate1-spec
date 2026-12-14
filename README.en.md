@@ -66,9 +66,9 @@ We built the Angular board as a team. For my portfolio version, I replaced Supab
 | **AI tools** | <img src="assets/stack/claude.svg" alt="Claude" width="92"> <img src="assets/stack/codex.svg" alt="Codex" width="92"> <img src="assets/stack/antigravity.svg" alt="Google Antigravity" width="92"> <img src="assets/stack/gemini.svg" alt="Gemini" width="92"> |
 | **Teamwork** | <img src="assets/stack/scrum.svg" alt="Scrum" width="92"> |
 
-## What’s next
+## How I test Join
 
-I plan to add a browser test for Join that covers signing in and saving a task. I also want to reset the guest board regularly so new visitors always have sample tasks to explore.
+My [browser tests](https://github.com/thedawnpirate1-spec/Join/blob/6846f00c1e5c4bea27496fd83af0010c7d8215c2/e2e/board.pw.ts) check that guests and registered users can save a task and find it after reloading the page. The first guest login after each 24-hour window restores the sample data on the shared demo board. The team board stays intact.
 
 ## Let’s work together
 

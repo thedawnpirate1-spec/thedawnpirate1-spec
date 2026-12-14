@@ -66,9 +66,9 @@ Das Angular-Board haben wir im Team gebaut. Für meine Portfolio-Version habe ic
 | **KI-Tools** | <img src="assets/stack/claude.svg" alt="Claude" width="92"> <img src="assets/stack/codex.svg" alt="Codex" width="92"> <img src="assets/stack/antigravity.svg" alt="Google Antigravity" width="92"> <img src="assets/stack/gemini.svg" alt="Gemini" width="92"> |
 | **Arbeitsweise** | <img src="assets/stack/scrum.svg" alt="Scrum" width="92"> |
 
-## Als Nächstes
+## Wie ich Join teste
 
-Für Join plane ich einen automatisierten Browsertest vom Login bis zur gespeicherten Aufgabe. Außerdem möchte ich das Gastboard regelmäßig zurücksetzen, damit neue Besucher immer Beispielaufgaben vorfinden.
+Meine [Browsertests](https://github.com/thedawnpirate1-spec/Join/blob/6846f00c1e5c4bea27496fd83af0010c7d8215c2/e2e/board.pw.ts) prüfen, ob Gäste und registrierte Nutzer eine Aufgabe speichern und nach dem Neuladen wiederfinden. Auf dem gemeinsamen Gastboard stellt der erste Gast-Login nach Ablauf von 24 Stunden die Beispieldaten wieder her. Das Teamboard bleibt dabei unverändert.
 
 ## Lass uns zusammenarbeiten
 
