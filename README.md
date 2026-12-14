@@ -1,41 +1,77 @@
-# Hallo, ich bin Leon Lammerich.
+[![Leon Lammerich · Full Stack Developer](assets/header.svg)](https://leonlammerich.com/)
 
-**Full-Stack-Entwickler aus der Region Bonn · offen für Remote-Arbeit**
+**Deutsch** · [English](https://github.com/thedawnpirate1-spec/thedawnpirate1-spec/blob/main/README.en.md)
 
-Ich entwickle Websites und Webanwendungen mit TypeScript und Python. Am liebsten arbeite ich an Funktionen, die man direkt ausprobieren kann. Bei meinem Kanban-Board Join kannst du zum Beispiel eine Karte verschieben, die Seite neu laden und sehen, wie die Karte an ihrem neuen Platz bleibt.
+**Hi, ich bin Leon aus der Region Bonn.** Ich entwickle Websites und Webanwendungen mit TypeScript und Python. Ich bin offen für Kundenprojekte und Stellen im Frontend, Backend oder in der Full-Stack-Entwicklung, auch remote.
 
-[Portfolio](https://leonlammerich.com/) · [E-Mail](mailto:leonlammerich@gmx.de) · [LinkedIn](https://www.linkedin.com/in/leon-lammerich-800733406/) · [English](https://github.com/thedawnpirate1-spec/thedawnpirate1-spec/blob/main/README.en.md)
+[![Portfolio](assets/portfolio.svg)](https://leonlammerich.com/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/leon-lammerich-800733406/) [![E-Mail](assets/email.svg)](mailto:leonlammerich@gmx.de)
 
-## Drei Projekte zum Kennenlernen
+## Join · Vom Teamprojekt zur eigenen API
 
-### Join · Vom Teamprojekt zur eigenen API
+**Angular · TypeScript · Django REST Framework · SQLite**
 
-Das Kanban-Board haben wir als Team mit Angular entwickelt. Für meine Portfolio-Version habe ich die Supabase-Anbindung durch eine eigene Django-REST-API mit SQLite ersetzt. Sie verwaltet Anmeldungen, Kontakte, Aufgaben und Teilaufgaben. Wenn das Speichern einer neuen Reihenfolge fehlschlägt, stellt das Board die vorherige Ansicht wieder her.
+Verschiebe als Gast eine Aufgabe auf dem Board und lade die Seite neu. Die Karte bleibt an ihrem neuen Platz. Falls das Speichern fehlschlägt, springt sie zurück.
 
-[Als Gast ausprobieren](https://leonlammerich.com/join/) · [Full-Stack-Code](https://github.com/thedawnpirate1-spec/Join/tree/codex/join-django-backend) · [Meine Änderungen im Detail](https://github.com/thedawnpirate1-spec/Join/pull/2)
+[![Join mit vier Spalten und drei Beispielaufgaben](assets/join.png)](https://leonlammerich.com/join/)
 
-### Videoflix · Vom Upload zum Stream
+Das Angular-Board haben wir im Team gebaut. Für meine Portfolio-Version habe ich Supabase durch eine eigene Django-API ersetzt. Sie verwaltet Anmeldungen, Kontakte, Aufgaben und Teilaufgaben.
 
-Für das vorgegebene Frontend der Developer Akademie habe ich ein Backend gebaut, das hochgeladene Videos im Hintergrund für Streaming in drei Auflösungen aufbereitet. Erst wenn die Verarbeitung abgeschlossen ist, erscheint ein Video im Katalog. Fehlgeschlagene Aufträge lassen sich im Adminbereich erneut starten.
+**[Als Gast ausprobieren](https://leonlammerich.com/join/)** · [Full-Stack-Code](https://github.com/thedawnpirate1-spec/Join/tree/codex/join-django-backend) · [Meine Änderungen](https://github.com/thedawnpirate1-spec/Join/pull/2)
 
-[Backend mit Django, PostgreSQL und Docker ansehen](https://github.com/thedawnpirate1-spec/videoflix)
+## Weitere Projekte
 
-### Quizly · Aus einem Video wird ein Quiz
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/thedawnpirate1-spec/videoflix"><img src="assets/videoflix.svg" alt="Upload → FFmpeg → HLS" width="100%"></a>
+<h3>Videoflix</h3>
+<p><strong>Django · PostgreSQL · Docker</strong></p>
+<p>Mein Backend bereitet Videos im Hintergrund für drei Auflösungen auf. Erst wenn alle Streams bereit sind, erscheint das Video im Katalog.</p>
+<a href="https://github.com/thedawnpirate1-spec/videoflix">Code ansehen</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/thedawnpirate1-spec/quizly-backend"><img src="assets/quizly.svg" alt="Whisper → Gemini → Quiz" width="100%"></a>
+<h3>Quizly</h3>
+<p><strong>Django · Whisper · Gemini</strong></p>
+<p>Aus einem YouTube-Video erstellt meine API zehn Quizfragen. Whisper transkribiert den Ton lokal. Gemini formuliert die Fragen aus dem Text.</p>
+<a href="https://github.com/thedawnpirate1-spec/quizly-backend">Code ansehen</a> · <a href="https://github.com/thedawnpirate1-spec/quizly-backend/blob/main/docs/API.md">API</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://leonlammerich.com/pokedex/"><img src="assets/pokedex.png" alt="Pokédex" width="100%"></a>
+<h3>Pokédex</h3>
+<p><strong>JavaScript · PokéAPI</strong></p>
+<p>Mein Pokédex lädt die Pokémon direkt aus der PokéAPI und zeigt ihre Eigenschaften auf einzelnen Karten.</p>
+<a href="https://leonlammerich.com/pokedex/">Demo</a> · <a href="https://github.com/thedawnpirate1-spec/pokemon">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://leonlammerich.com/el-pollo-loco/"><img src="assets/el-pollo-loco.svg" alt="El Pollo Loco" width="100%"></a>
+<h3>El Pollo Loco</h3>
+<p><strong>JavaScript · Canvas</strong></p>
+<p>In meinem ersten Jump ’n’ Run steuert ihr Pepe durch die Wüste. Für die Spielfiguren und ihre Bewegungen verwende ich JavaScript-Klassen.</p>
+<a href="https://leonlammerich.com/el-pollo-loco/">Spielen</a> · <a href="https://github.com/thedawnpirate1-spec/El-pollo-Loco">Code</a>
+</td>
+</tr>
+</table>
 
-Meine Django-API erstellt aus einem YouTube-Video zehn Multiple-Choice-Fragen. Whisper transkribiert den Ton lokal. Gemini erhält anschließend das Transkript und erzeugt daraus die Fragen. Angemeldete Nutzer können ihre eigenen Quizze verwalten.
+## Mein Tech-Stack
 
-[Quellcode und lokale Einrichtung](https://github.com/thedawnpirate1-spec/quizly-backend)
+| Bereich | Technologien |
+| --- | --- |
+| **Frontend** | <img src="assets/frontend.svg" alt="" height="34"><br>Angular · React · Next.js · TypeScript · Tailwind CSS |
+| **Backend** | <img src="assets/backend.svg" alt="" height="34"><br>Python · Django · REST APIs |
+| **Datenbanken** | <img src="assets/data.svg" alt="" height="34"><br>PostgreSQL · SQLite · Supabase |
+| **Tools** | <img src="assets/tools.svg" alt="" height="34"><br>Git · Docker · VS Code |
 
-Weitere Browserprojekte zum Ausprobieren sind mein [Pokédex](https://leonlammerich.com/pokedex/) und das JavaScript-Spiel [El Pollo Loco](https://leonlammerich.com/el-pollo-loco/).
+## Als Nächstes
 
-## Was ich als Nächstes vorhabe
-
-Bei Join möchte ich das Gastboard regelmäßig auf Beispieldaten zurücksetzen, damit neue Besucher eine gefüllte Demo vorfinden. Außerdem möchte ich den Weg vom Login bis zur gespeicherten Aufgabe mit automatisierten Browsertests abdecken.
+Für Join plane ich einen automatisierten Browsertest vom Login bis zur gespeicherten Aufgabe. Außerdem möchte ich das Gastboard regelmäßig zurücksetzen, damit neue Besucher immer Beispielaufgaben vorfinden.
 
 ## Lass uns zusammenarbeiten
 
-- **Du planst eine Website oder Webanwendung?** Erzähl mir, wer sie nutzen soll und was diese Menschen dort erledigen möchten. Eine Skizze oder ein Link zur bisherigen Seite reicht für den Anfang.
-- **Du suchst Verstärkung für dein Team?** Ich bin offen für neue berufliche Herausforderungen als Frontend-, Backend- oder Full-Stack-Entwickler. Besonders gerne arbeite ich mit Angular, React, Next.js, Python und Django. Ich freue mich darauf, euch und eure Projekte kennenzulernen.
-- **Du möchtest an einem Projekt mitarbeiten?** Schick mir deine Idee oder eröffne ein Issue im passenden Repository.
+- **Du planst eine Website oder Webanwendung?** Erzähl mir, wer sie nutzen soll und was diese Menschen dort erledigen möchten. Eine Skizze reicht für den Anfang.
+- **Ihr sucht Verstärkung?** Schreibt mir, woran ihr arbeitet und wo ich euch im Team unterstützen kann.
+- **Du möchtest mitentwickeln?** Eröffne gerne ein Issue im passenden Repository.
 
-Du erreichst mich unter [leonlammerich@gmx.de](mailto:leonlammerich@gmx.de) oder über mein [Kontaktformular](https://leonlammerich.com/#contact).
+[leonlammerich@gmx.de](mailto:leonlammerich@gmx.de) · [Kontaktformular](https://leonlammerich.com/#contact)

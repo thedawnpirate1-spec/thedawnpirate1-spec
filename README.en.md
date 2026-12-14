@@ -1,41 +1,77 @@
-# Hi, I’m Leon Lammerich.
+[![Leon Lammerich · Full Stack Developer](assets/header.svg)](https://leonlammerich.com/)
 
-**Full-stack developer based near Bonn, Germany · open to remote work**
+[Deutsch](https://github.com/thedawnpirate1-spec) · **English**
 
-I build websites and web applications with TypeScript and Python. I like working on features you can try for yourself. On my Kanban board, Join, you can move a card, refresh the page and see it stay where you left it.
+**Hi, I’m Leon, a developer based near Bonn, Germany.** I build websites and web apps with TypeScript and Python. I’m open to client projects and frontend, backend or full-stack positions, including remote work.
 
-[Portfolio](https://leonlammerich.com/) · [Email](mailto:leonlammerich@gmx.de) · [LinkedIn](https://www.linkedin.com/in/leon-lammerich-800733406/) · [Deutsch](https://github.com/thedawnpirate1-spec/thedawnpirate1-spec/blob/main/README.md)
+[![Portfolio](assets/portfolio.svg)](https://leonlammerich.com/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/leon-lammerich-800733406/) [![Email](assets/mail.svg)](mailto:leonlammerich@gmx.de)
 
-## Selected work
+## Join · From team project to custom API
 
-### Join · From a team project to a custom API
+**Angular · TypeScript · Django REST Framework · SQLite**
 
-We built this Angular Kanban board as a team. For my portfolio version, I replaced the Supabase integration with a Django REST API backed by SQLite. It handles sign-in, contacts, tasks and subtasks. If a move fails to save, the board restores the previous layout.
+Move a task on the guest board and refresh the page. The card stays where you put it. If the save fails, the card moves back.
 
-[Try the guest demo](https://leonlammerich.com/join/) · [Full-stack source](https://github.com/thedawnpirate1-spec/Join/tree/codex/join-django-backend) · [Review my changes](https://github.com/thedawnpirate1-spec/Join/pull/2)
+[![Join board with four columns and three sample tasks](assets/join.png)](https://leonlammerich.com/join/)
 
-### Videoflix · From upload to streaming
+We built the Angular board as a team. For my portfolio version, I replaced Supabase with a Django API that handles sign-in, contacts, tasks and subtasks.
 
-I built the backend for a frontend provided by Developer Akademie. A background worker processes uploads into three streaming resolutions. Videos appear in the catalog once processing succeeds, and admins can retry failed jobs.
+**[Try the guest demo](https://leonlammerich.com/join/)** · [Full-stack source](https://github.com/thedawnpirate1-spec/Join/tree/codex/join-django-backend) · [My changes](https://github.com/thedawnpirate1-spec/Join/pull/2)
 
-[Explore the Django, PostgreSQL and Docker setup](https://github.com/thedawnpirate1-spec/videoflix)
+## More projects
 
-### Quizly · Turning a video into a quiz
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/thedawnpirate1-spec/videoflix"><img src="assets/videoflix.svg" alt="Upload → FFmpeg → HLS" width="100%"></a>
+<h3>Videoflix</h3>
+<p><strong>Django · PostgreSQL · Docker</strong></p>
+<p>My backend processes uploads in three resolutions. Videos appear in the catalog once all streams are ready.</p>
+<a href="https://github.com/thedawnpirate1-spec/videoflix">Source code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/thedawnpirate1-spec/quizly-backend"><img src="assets/quizly.svg" alt="Whisper → Gemini → Quiz" width="100%"></a>
+<h3>Quizly</h3>
+<p><strong>Django · Whisper · Gemini</strong></p>
+<p>My API turns a YouTube video into ten quiz questions. Whisper transcribes the audio locally and Gemini writes questions from the transcript.</p>
+<a href="https://github.com/thedawnpirate1-spec/quizly-backend">Source code</a> · <a href="https://github.com/thedawnpirate1-spec/quizly-backend/blob/main/docs/API.md">API</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://leonlammerich.com/pokedex/"><img src="assets/pokedex.png" alt="Pokédex" width="100%"></a>
+<h3>Pokédex</h3>
+<p><strong>JavaScript · PokéAPI</strong></p>
+<p>My Pokédex fetches Pokémon from the PokéAPI and displays their attributes on individual cards.</p>
+<a href="https://leonlammerich.com/pokedex/">Demo</a> · <a href="https://github.com/thedawnpirate1-spec/pokemon">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://leonlammerich.com/el-pollo-loco/"><img src="assets/el-pollo-loco.svg" alt="El Pollo Loco" width="100%"></a>
+<h3>El Pollo Loco</h3>
+<p><strong>JavaScript · Canvas</strong></p>
+<p>Guide Pepe through the desert in my first platform game. I used JavaScript classes to model the characters and their movements.</p>
+<a href="https://leonlammerich.com/el-pollo-loco/">Play</a> · <a href="https://github.com/thedawnpirate1-spec/El-pollo-Loco">Code</a>
+</td>
+</tr>
+</table>
 
-My Django API generates ten multiple-choice questions from a YouTube video. Whisper transcribes the audio locally, then Gemini uses the transcript to create the questions. Signed-in users can manage their own quizzes.
+## My tech stack
 
-[Source and local setup](https://github.com/thedawnpirate1-spec/quizly-backend)
-
-You can also explore my [Pokédex](https://leonlammerich.com/pokedex/) or play [El Pollo Loco](https://leonlammerich.com/el-pollo-loco/) in your browser.
+| Area | Technologies |
+| --- | --- |
+| **Frontend** | <img src="assets/frontend.svg" alt="" height="34"><br>Angular · React · Next.js · TypeScript · Tailwind CSS |
+| **Backend** | <img src="assets/backend.svg" alt="" height="34"><br>Python · Django · REST APIs |
+| **Databases** | <img src="assets/data.svg" alt="" height="34"><br>PostgreSQL · SQLite · Supabase |
+| **Tools** | <img src="assets/tools.svg" alt="" height="34"><br>Git · Docker · VS Code |
 
 ## What’s next
 
-I’d like to reset Join’s shared guest board regularly so visitors always have sample tasks to explore. I also plan to add automated browser tests covering the journey from signing in to saving a task.
+I plan to add a browser test for Join that covers signing in and saving a task. I also want to reset the guest board regularly so new visitors always have sample tasks to explore.
 
-## Get in touch
+## Let’s work together
 
-- **Planning a website or web app?** Tell me who it’s for and what they need to do. A sketch or a link to the current site is a great starting point.
-- **Hiring for your team?** I’m interested in roles working with Angular or React and Next.js on the frontend and Python and Django on the backend. I’d love to hear what your team is building and where I could contribute.
-- **Want to collaborate?** Send me your idea or open an issue in the relevant repository.
+- **Planning a website or web app?** Tell me who will use it and what they need to do. A sketch is enough to get started.
+- **Hiring for your team?** Tell me what you’re building and where I could help.
+- **Want to contribute?** Feel free to open an issue in the project repository.
 
-Email me at [leonlammerich@gmx.de](mailto:leonlammerich@gmx.de) or use my [contact form](https://leonlammerich.com/#contact).
+[leonlammerich@gmx.de](mailto:leonlammerich@gmx.de) · [Contact form](https://leonlammerich.com/#contact)

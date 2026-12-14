@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230">
+<rect width="640" height="230" rx="18" fill="#172c3c"/>
+<path d="M175 88h66l-10-10m10 10-10 10M399 88h66l-10-10m10 10-10 10" stroke="74ebc8" stroke-width="4" fill="none"/>
+<g transform="translate(102 88)"><circle r="55" fill="74ebc8" opacity=".12"/><path d="M-30 0h1m9-14v28m10-38v48M0-15v30M10-30v60m10-40v20M30-5v10" stroke="74ebc8" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="5"/><text y="105" font-family="Arial,sans-serif" text-anchor="middle" fill="white" font-weight="bold" font-size="32">Whisper</text></g>
+<g transform="translate(320 88)"><circle r="55" fill="74ebc8" opacity=".12"/><path d="M0-33Q3-3 33 0Q3 3 0 33Q-3 3-33 0Q-3-3 0-33Z" stroke="74ebc8" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="5"/><text y="105" font-family="Arial,sans-serif" text-anchor="middle" fill="white" font-weight="bold" font-size="32">Gemini</text></g>
+<g transform="translate(538 88)"><circle r="55" fill="74ebc8" opacity=".12"/><path d="M-32-17l6 6 12-15M-3-17h34M-32 10l6 6 12-15M-3 10h34" stroke="74ebc8" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-width="5"/><text y="105" font-family="Arial,sans-serif" text-anchor="middle" fill="white" font-weight="bold" font-size="32">10 × Quiz</text></g>
+</svg>

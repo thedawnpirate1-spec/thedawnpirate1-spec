@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <title>Leon Lammerich · Full Stack Developer</title>
+  <defs>
+    <linearGradient id="blue" x2="1" y2=".35">
+      <stop stop-color="#081941"/><stop offset=".58" stop-color="#1742ba"/><stop offset="1" stop-color="#548aff"/>
+    </linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#abcfff" opacity=".42"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="300" rx="26"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .greeting {animation:welcome .85s ease-out}
+      .orbit {transform-origin:972px 150px;animation:rotate 4s ease-out}
+      @keyframes welcome {from {opacity:0;transform:translateY(12px)}}
+      @keyframes rotate {from {transform:rotate(-30deg)}}
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#blue)"/>
+    <path d="M715 0H1200V300H715Z" fill="url(#grid)"/>
+    <g class="orbit" stroke="#bae7ff" fill="none">
+      <circle cx="972" cy="150" r="198" opacity=".5"/><circle cx="972" cy="150" r="143" opacity=".65"/>
+      <ellipse cx="972" cy="150" rx="255" ry="72" transform="rotate(-27 972 150)" stroke-width="2"/>
+      <circle cx="829" cy="150" r="7" fill="#aefff1"/><circle cx="1073" cy="49" r="6" fill="#fff"/>
+    </g>
+    <circle cx="972" cy="150" r="112" fill="#0b2261" stroke="#8ac4ff" stroke-width="2"/>
+    <g font-family="Georgia,serif" font-size="146" font-weight="bold"><text x="896" y="185" fill="#fff">L</text><text x="946" y="219" fill="#75ceff">L</text></g>
+    <g font-family="Arial,Helvetica,sans-serif" fill="white">
+      <text class="greeting" x="68" y="78" fill="#a5f4ff" font-size="27" letter-spacing="4" font-weight="bold">HELLO, WORLD!</text>
+      <text x="64" y="171" font-size="82" font-weight="bold" letter-spacing="-3">Leon Lammerich</text>
+      <text x="69" y="237" font-size="39" fill="#d2e8ff">Full Stack Developer</text>
+    </g>
+  </g>
+</svg>
