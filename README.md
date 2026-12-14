@@ -35,7 +35,7 @@ Bei Join möchte ich das Gastboard regelmäßig auf Beispieldaten zurücksetzen,
 ## Lass uns zusammenarbeiten
 
 - **Du planst eine Website oder Webanwendung?** Erzähl mir, wer sie nutzen soll und was diese Menschen dort erledigen möchten. Eine Skizze oder ein Link zur bisherigen Seite reicht für den Anfang.
-- **Du suchst Verstärkung für dein Team?** Ich interessiere mich für Rollen mit Angular oder React und Next.js im Frontend sowie Python und Django im Backend. Schreib mir gern, woran dein Team arbeitet und welche Aufgabe ich übernehmen könnte.
+- **Du suchst Verstärkung für dein Team?** Ich bin offen für neue berufliche Herausforderungen als Frontend-, Backend- oder Full-Stack-Entwickler. Besonders gerne arbeite ich mit Angular, React, Next.js, Python und Django. Ich freue mich darauf, euch und eure Projekte kennenzulernen.
 - **Du möchtest an einem Projekt mitarbeiten?** Schick mir deine Idee oder eröffne ein Issue im passenden Repository.
 
 Du erreichst mich unter [leonlammerich@gmx.de](mailto:leonlammerich@gmx.de) oder über mein [Kontaktformular](https://leonlammerich.com/#contact).
