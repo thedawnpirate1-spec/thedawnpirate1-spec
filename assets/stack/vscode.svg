@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="84" viewBox="0 0 92 84">
+<title>VS Code</title>
+<rect x="1" y="1" width="90" height="82" rx="12" fill="#19263c"/>
+<rect x="22" y="4" width="48" height="48" rx="12" fill="#1271b8"/>
+<svg x="30" y="12" width="32" height="32" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 75 75" fill="white"><path fill="white" fill-rule="evenodd" d="M4 20L13 13L29 27L53 3L70 10V65L53 72L29 48L13 62L4 55L20 37.5ZM39 37.5L53 48V27Z"/></svg>
+<text x="46" y="67" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="600" fill="#f2f6ff">VS Code</text>
+</svg>

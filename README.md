@@ -59,10 +59,12 @@ Das Angular-Board haben wir im Team gebaut. Für meine Portfolio-Version habe ic
 
 | Bereich | Technologien |
 | --- | --- |
-| **Frontend** | <img src="assets/frontend.svg" alt="" height="34"><br>Angular · React · Next.js · TypeScript · Tailwind CSS |
-| **Backend** | <img src="assets/backend.svg" alt="" height="34"><br>Python · Django · REST APIs |
-| **Datenbanken** | <img src="assets/data.svg" alt="" height="34"><br>PostgreSQL · SQLite · Supabase |
-| **Tools** | <img src="assets/tools.svg" alt="" height="34"><br>Git · Docker · VS Code |
+| **Frontend** | <img src="assets/stack/angular.svg" alt="Angular" width="92"> <img src="assets/stack/react.svg" alt="React" width="92"> <img src="assets/stack/nextjs.svg" alt="Next.js" width="92"> <img src="assets/stack/typescript.svg" alt="TypeScript" width="92"> <img src="assets/stack/tailwindcss.svg" alt="Tailwind CSS" width="92"> |
+| **Backend** | <img src="assets/stack/python.svg" alt="Python" width="92"> <img src="assets/stack/django.svg" alt="Django" width="92"> <img src="assets/stack/api.svg" alt="REST APIs" width="92"> |
+| **Datenbanken** | <img src="assets/stack/postgresql.svg" alt="PostgreSQL" width="92"> <img src="assets/stack/sql.svg" alt="SQLite" width="92"> <img src="assets/stack/superbase.svg" alt="Supabase" width="92"> |
+| **Tools** | <img src="assets/stack/git.svg" alt="Git" width="92"> <img src="assets/stack/docker.svg" alt="Docker" width="92"> <img src="assets/stack/vscode.svg" alt="VS Code" width="92"> |
+| **KI-Tools** | <img src="assets/stack/claude.svg" alt="Claude" width="92"> <img src="assets/stack/codex.svg" alt="Codex" width="92"> <img src="assets/stack/antigravity.svg" alt="Google Antigravity" width="92"> <img src="assets/stack/gemini.svg" alt="Gemini" width="92"> |
+| **Arbeitsweise** | <img src="assets/stack/scrum.svg" alt="Scrum" width="92"> |
 
 ## Als Nächstes
 
