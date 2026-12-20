@@ -20,6 +20,10 @@ We built the Angular board as a team. For my portfolio version, I replaced Supab
 
 [Try the guest demo](https://leonlammerich.com/join/) · [Explore team features in development](https://github.com/thedawnpirate1-spec/Join/tree/feature/sprint-7-reliability)
 
+## In development · Windows application
+
+Alongside my web projects, I’m working on a Windows application. An interactive 3D view shares the same JavaScript and WebGL code across the desktop app and the browser.
+
 ## More projects
 
 <table>

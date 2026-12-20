@@ -20,6 +20,10 @@ Das Angular-Board entstand im Team. Für meine Portfolio-Version habe ich Supaba
 
 [Als Gast ausprobieren](https://leonlammerich.com/join/) · [Entwicklungsstand mit Teamfunktionen](https://github.com/thedawnpirate1-spec/Join/tree/feature/sprint-7-reliability)
 
+## In Entwicklung · Windows-Anwendung
+
+Neben meinen Webprojekten arbeite ich an einer Windows-Anwendung. Für eine interaktive 3D-Ansicht verwende ich denselben JavaScript- und WebGL-Code in der Anwendung und im Browser.
+
 ## Weitere Projekte
 
 <table>
