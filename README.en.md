@@ -2,9 +2,9 @@
 
 [Deutsch](https://github.com/thedawnpirate1-spec) · **English**
 
-**Hi, I’m Leon, a developer based near Bonn, Germany.** I build websites and web apps with TypeScript and Python. I’m open to client projects and frontend, backend or full-stack positions, including remote work.
+**Hi, I’m Leon, a full-stack developer based near Bonn, Germany.** I build web apps with Angular, TypeScript and Python. I enjoy taking a project from its first interface through API design and testing. I’m open to client projects and frontend, backend or full-stack roles, including remote work.
 
-[![Portfolio](assets/portfolio.svg)](https://leonlammerich.com/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/leon-lammerich-800733406/) [![Email](assets/mail.svg)](mailto:leonlammerich@gmx.de)
+[![Portfolio](assets/portfolio.svg)](https://leonlammerich.com/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/leon-lammerich-800733406/)
 
 ## Join · From team project to custom API
 
@@ -26,7 +26,7 @@ We built the Angular board as a team. For my portfolio version, I replaced Supab
 <a href="https://github.com/thedawnpirate1-spec/videoflix"><img src="assets/videoflix.svg" alt="Upload → FFmpeg → HLS" width="100%"></a>
 <h3>Videoflix</h3>
 <p><strong>Django · PostgreSQL · Docker</strong></p>
-<p>My backend processes uploads in three resolutions. Videos appear in the catalog once all streams are ready.</p>
+<p>My backend processes videos in the background to produce three resolutions. Videos appear in the catalog once all streams are ready.</p>
 <a href="https://github.com/thedawnpirate1-spec/videoflix">Source code</a>
 </td>
 <td width="50%" valign="top">
@@ -64,7 +64,7 @@ We built the Angular board as a team. For my portfolio version, I replaced Supab
 | **Databases** | <img src="assets/stack/postgresql.svg" alt="PostgreSQL" width="92"> <img src="assets/stack/sql.svg" alt="SQLite" width="92"> <img src="assets/stack/superbase.svg" alt="Supabase" width="92"> |
 | **Tools** | <img src="assets/stack/git.svg" alt="Git" width="92"> <img src="assets/stack/docker.svg" alt="Docker" width="92"> <img src="assets/stack/vscode.svg" alt="VS Code" width="92"> <img src="assets/stack/jsdoc.svg" alt="JSDoc" width="92"> |
 | **AI tools** | <img src="assets/stack/claude.svg" alt="Claude" width="92"> <img src="assets/stack/codex.svg" alt="Codex" width="92"> <img src="assets/stack/antigravity.svg" alt="Google Antigravity" width="92"> <img src="assets/stack/gemini.svg" alt="Gemini" width="92"> |
-| **Teamwork** | <img src="assets/stack/scrum.svg" alt="Scrum" width="92"> |
+| **Methodology** | <img src="assets/stack/scrum.svg" alt="Scrum" width="92"> |
 
 ## How I test Join
 
@@ -76,4 +76,4 @@ My [browser tests](https://github.com/thedawnpirate1-spec/Join/blob/6846f00c1e5c
 - **Hiring for your team?** Tell me what you’re building and where I could help.
 - **Want to contribute?** Feel free to open an issue in the project repository.
 
-[leonlammerich@gmx.de](mailto:leonlammerich@gmx.de) · [Contact form](https://leonlammerich.com/#contact)
+[Contact form](https://leonlammerich.com/#contact)

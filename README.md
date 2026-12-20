@@ -2,9 +2,9 @@
 
 **Deutsch** · [English](https://github.com/thedawnpirate1-spec/thedawnpirate1-spec/blob/main/README.en.md)
 
-**Hi, ich bin Leon aus der Region Bonn.** Ich entwickle Websites und Webanwendungen mit TypeScript und Python. Ich bin offen für Kundenprojekte und Stellen im Frontend, Backend oder in der Full-Stack-Entwicklung, auch remote.
+**Hi, ich bin Leon, Full-Stack-Entwickler aus der Region Bonn.** Ich entwickle Webanwendungen mit Angular, TypeScript und Python. Am liebsten begleite ich ein Projekt von der ersten Oberfläche bis zum API-Design und den Tests. Ich bin offen für Kundenprojekte und Stellen im Frontend, Backend oder in der Full-Stack-Entwicklung, auch remote.
 
-[![Portfolio](assets/portfolio.svg)](https://leonlammerich.com/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/leon-lammerich-800733406/) [![E-Mail](assets/email.svg)](mailto:leonlammerich@gmx.de)
+[![Portfolio](assets/portfolio.svg)](https://leonlammerich.com/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/leon-lammerich-800733406/)
 
 ## Join · Vom Teamprojekt zur eigenen API
 
@@ -49,7 +49,7 @@ Das Angular-Board haben wir im Team gebaut. Für meine Portfolio-Version habe ic
 <a href="https://leonlammerich.com/el-pollo-loco/"><img src="assets/el-pollo-loco.svg" alt="El Pollo Loco" width="100%"></a>
 <h3>El Pollo Loco</h3>
 <p><strong>JavaScript · Canvas</strong></p>
-<p>In meinem ersten Jump ’n’ Run steuert ihr Pepe durch die Wüste. Für die Spielfiguren und ihre Bewegungen verwende ich JavaScript-Klassen.</p>
+<p>In meinem ersten Jump ’n’ Run steuerst du Pepe durch die Wüste. Für die Spielfiguren und ihre Bewegungen verwende ich JavaScript-Klassen.</p>
 <a href="https://leonlammerich.com/el-pollo-loco/">Spielen</a> · <a href="https://github.com/thedawnpirate1-spec/El-pollo-Loco">Code</a>
 </td>
 </tr>
@@ -76,4 +76,4 @@ Meine [Browsertests](https://github.com/thedawnpirate1-spec/Join/blob/6846f00c1e
 - **Ihr sucht Verstärkung?** Schreibt mir, woran ihr arbeitet und wo ich euch im Team unterstützen kann.
 - **Du möchtest mitentwickeln?** Eröffne gerne ein Issue im passenden Repository.
 
-[leonlammerich@gmx.de](mailto:leonlammerich@gmx.de) · [Kontaktformular](https://leonlammerich.com/#contact)
+[Kontaktformular](https://leonlammerich.com/#contact)
