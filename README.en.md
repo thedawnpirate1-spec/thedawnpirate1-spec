@@ -14,9 +14,11 @@ Move a task on the guest board and refresh the page. The card stays where you pu
 
 [![Join board with four columns and three sample tasks](assets/join.png)](https://leonlammerich.com/join/)
 
-We built the Angular board as a team. For my portfolio version, I replaced Supabase with a Django API that handles sign-in, contacts, tasks and subtasks.
+We built the Angular board as a team. For my portfolio version, I replaced Supabase with a Django API that manages sign-in, contacts, tasks and subtasks.
 
-**[Try the guest demo](https://leonlammerich.com/join/)** · [Full-stack source](https://github.com/thedawnpirate1-spec/Join/tree/codex/join-django-backend) · [My changes](https://github.com/thedawnpirate1-spec/Join/pull/2)
+**On the development branch**, teams can create multiple projects and boards. The API checks who can view or edit tasks on each request. When someone mentions a teammate in a comment, the notification takes them straight to the task.
+
+[Try the guest demo](https://leonlammerich.com/join/) · [Explore team features in development](https://github.com/thedawnpirate1-spec/Join/tree/feature/sprint-7-reliability)
 
 ## More projects
 
@@ -68,7 +70,7 @@ We built the Angular board as a team. For my portfolio version, I replaced Supab
 
 ## How I test Join
 
-My [browser tests](https://github.com/thedawnpirate1-spec/Join/blob/6846f00c1e5c4bea27496fd83af0010c7d8215c2/e2e/board.pw.ts) check that guests and registered users can save a task and find it after reloading the page. The first guest login after each 24-hour window restores the sample data on the shared demo board. The team board stays intact.
+My [browser tests](https://github.com/thedawnpirate1-spec/Join/blob/feature/sprint-7-reliability/e2e/board.pw.ts) check that private tasks stay separate when switching to a team board and that a mention opens the right task on both mobile and desktop.
 
 ## Let’s work together
 

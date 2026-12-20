@@ -14,9 +14,11 @@ Verschiebe als Gast eine Aufgabe auf dem Board und lade die Seite neu. Die Karte
 
 [![Join mit vier Spalten und drei Beispielaufgaben](assets/join.png)](https://leonlammerich.com/join/)
 
-Das Angular-Board haben wir im Team gebaut. Für meine Portfolio-Version habe ich Supabase durch eine eigene Django-API ersetzt. Sie verwaltet Anmeldungen, Kontakte, Aufgaben und Teilaufgaben.
+Das Angular-Board entstand im Team. Für meine Portfolio-Version habe ich Supabase durch eine eigene Django-API ersetzt. Sie verwaltet Anmeldungen, Kontakte, Aufgaben und Teilaufgaben.
 
-**[Als Gast ausprobieren](https://leonlammerich.com/join/)** · [Full-Stack-Code](https://github.com/thedawnpirate1-spec/Join/tree/codex/join-django-backend) · [Meine Änderungen](https://github.com/thedawnpirate1-spec/Join/pull/2)
+**Im Entwicklungsbranch** können Teams mehrere Projekte und Boards anlegen. Die API prüft bei jedem Zugriff, wer Aufgaben lesen oder bearbeiten darf. Wer in einem Kommentar erwähnt wird, kann die Aufgabe direkt aus der Benachrichtigung öffnen.
+
+[Als Gast ausprobieren](https://leonlammerich.com/join/) · [Entwicklungsstand mit Teamfunktionen](https://github.com/thedawnpirate1-spec/Join/tree/feature/sprint-7-reliability)
 
 ## Weitere Projekte
 
@@ -68,7 +70,7 @@ Das Angular-Board haben wir im Team gebaut. Für meine Portfolio-Version habe ic
 
 ## Wie ich Join teste
 
-Meine [Browsertests](https://github.com/thedawnpirate1-spec/Join/blob/6846f00c1e5c4bea27496fd83af0010c7d8215c2/e2e/board.pw.ts) prüfen, ob Gäste und registrierte Nutzer eine Aufgabe speichern und nach dem Neuladen wiederfinden. Auf dem gemeinsamen Gastboard stellt der erste Gast-Login nach Ablauf von 24 Stunden die Beispieldaten wieder her. Das Teamboard bleibt dabei unverändert.
+Meine [Browsertests](https://github.com/thedawnpirate1-spec/Join/blob/feature/sprint-7-reliability/e2e/board.pw.ts) prüfen unter anderem, ob private Aufgaben beim Wechsel ins Teamboard getrennt bleiben und ob eine Erwähnung auf dem Handy und am PC die richtige Aufgabe öffnet.
 
 ## Lass uns zusammenarbeiten
 
